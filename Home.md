@@ -1,5 +1,5 @@
-Welcome to the CardiacRecorder_045_058 wiki!
-# Welcome to the Cardio-Tracker_008_011 wiki! 
+
+# Welcome to the CardiacRecorder_045_058 wiki!
 <h2>Team Members</h2>
 <table>
    <tbody><tr>
