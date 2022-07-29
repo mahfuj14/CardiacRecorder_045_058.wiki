@@ -1,11 +1,11 @@
 # Part 1
 ## Nadim Bin Hossain (Roll: 1807045)
-* Created Mock-Up UI Design.
+* Contributed to the Mock-Up UI Design.
 * Created UML Class Diagram.
 * Worked on Updated Mock-Up UI Design.
 * Created Storyboard Sequence.
 ## Mahfuj Hassan (Roll: 1807058)
-* Contributed to the Mock-Up UI Design.
+* Created Mock-Up UI Design.
 * Contributed to the UML Class Diagram.
 * Updated Mock-Up UI Design.
 # Part 2
