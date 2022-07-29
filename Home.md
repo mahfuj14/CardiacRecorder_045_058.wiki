@@ -14,21 +14,14 @@
 <h2>Project Part 1: Mock-Up UI Design & UML Diagram</h2>
 <ul>
 <li><a href="https://github.com/nadim1807045/CardiacRecorder4558/blob/main/First%20mockup%20design.png">First Mock-Up UI Design</a></li>
-<li><a href="">Final Mock-Up UI Design</a></li>
-<li><a href="https://github.com/nadim1807045/CardiacRecorder4558/blob/main/uml_design.jpeg">UML Class Diagram</a></li>
-</ul>
-<h2>Project Part 2: App Development & Video Demonstration</h2>
-<ul>
-<li><a href="">App demonstration video</a></li>
-<li><a href="">Unit testing Video</a></li>
-<li><a href="">UI testing Video</a></li>
-<li><a href="">Continuous Integration with GitHub Video</a></li>
+<li><a href="https://github.com/mahfuj14/CardiacRecorder_045_058/blob/main/image/final%20mock%20up.png">Final Mock-Up UI Design</a></li>
+<li><a href="https://github.com/mahfuj14/CardiacRecorder_045_058/blob/main/image/Screenshot%20(175).png">UML Class Diagram</a></li>
 </ul>
 <h2>Project Part 2: App Development & Video Demonstration</h2>
 <ul>
 <li><a href="https://www.youtube.com/watch?v=AjKIpZ4kveo">App demonstration video</a></li>
 <li><a href="https://www.youtube.com/watch?v=YayUFXu6dx4">Unit testing Video</a></li>
-<li><a href="">UI testing Video</a></li>
+<li><a href="https://www.youtube.com/shorts/LpMlE-1veIY">UI testing Video</a></li>
 <li><a href="">Continuous Integration with GitHub Video</a></li>
 </ul>
 <h2>Project Part 3: Javadoc & GitHub Wiki</h2>
