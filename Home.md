@@ -33,7 +33,7 @@
 </ul>
 <h2>Project Part 3: Javadoc & GitHub Wiki</h2>
 <ul>
-<li><a href="">Javadoc</a></li>
+<li><a href="https://mahfuj14.github.io/CardiacRecorder_045_058">Javadoc</a></li>
 <li><a href="">Project TODO list</a></li>
 <li><a href="">GitHub Wiki</a></li>
 <li><a href="https://github.com/mahfuj14/CardiacRecorder_045_058/blob/main/README.md">README page</a></li>
