@@ -3,7 +3,7 @@
 <h2>Team Members</h2>
 <table>
    <tbody><tr>
-       <td><img src="screenshots/img1.jpg" width="200"></td>
+       <td><img src="https://github.com/mahfuj14/CardiacRecorder_045_058/blob/main/screenshots/img3.jpg" width="200"></td>
        <td><img src="mahfuj.jpg" width="200"></td>
    </tr>
    <tr>
