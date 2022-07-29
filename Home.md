@@ -22,12 +22,12 @@
 <li><a href="https://www.youtube.com/watch?v=AjKIpZ4kveo">App demonstration video</a></li>
 <li><a href="https://www.youtube.com/watch?v=YayUFXu6dx4">Unit testing Video</a></li>
 <li><a href="https://www.youtube.com/shorts/LpMlE-1veIY">UI testing Video</a></li>
-<li><a href="">Continuous Integration with GitHub Video</a></li>
+<li><a href="https://www.youtube.com/watch?v=nHmO5VSHtgM">Continuous Integration with GitHub Video</a></li>
 </ul>
 <h2>Project Part 3: Javadoc & GitHub Wiki</h2>
 <ul>
 <li><a href="https://mahfuj14.github.io/CardiacRecorder_045_058">Javadoc</a></li>
 <li><a href="">Project TODO list</a></li>
-<li><a href="">GitHub Wiki</a></li>
+<li><a href="https://github.com/mahfuj14/CardiacRecorder_045_058/wiki">GitHub Wiki</a></li>
 <li><a href="https://github.com/mahfuj14/CardiacRecorder_045_058/blob/main/README.md">README page</a></li>
 </ul>
