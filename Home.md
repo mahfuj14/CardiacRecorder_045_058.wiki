@@ -3,7 +3,7 @@
 <h2>Team Members</h2>
 <table>
    <tbody><tr>
-       <td><img src="nadim.jpg" width="200"></td>
+       <td><img src="screenshots/img1.jpg" width="200"></td>
        <td><img src="mahfuj.jpg" width="200"></td>
    </tr>
    <tr>
