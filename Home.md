@@ -4,7 +4,7 @@
 <table>
    <tbody><tr>
        <td><img src="https://github.com/mahfuj14/CardiacRecorder_045_058/blob/main/nadim.jpg" width="200"></td>
-       <td><img src="https://github.com/mahfuj14/CardiacRecorder_045_058/blob/main/mahfuj.jpg" width="200"></td>
+       <td><img src="https://github.com/mahfuj14/CardiacRecorder_045_058/blob/main/mahfuj.jpg" height="500" width="200"></td>
    </tr>
    <tr>
        <td>Nadim Bin Hossain<br>Roll: 1807045</td>
