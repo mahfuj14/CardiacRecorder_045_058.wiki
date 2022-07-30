@@ -21,7 +21,7 @@
 <ul>
 <li><a href="https://www.youtube.com/watch?v=AjKIpZ4kveo">App demonstration video</a></li>
 <li><a href="https://www.youtube.com/watch?v=YayUFXu6dx4">Unit testing Video</a></li>
-<li><a href="https://www.youtube.com/shorts/LpMlE-1veIY">UI testing Video</a></li>
+<li><a href="https://www.youtube.com/watch?v=uw5iLJSl3ts">UI testing Video</a></li>
 <li><a href="https://www.youtube.com/watch?v=nHmO5VSHtgM">Continuous Integration with GitHub Video</a></li>
 </ul>
 <h2>Project Part 3: Javadoc & GitHub Wiki</h2>
