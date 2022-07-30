@@ -15,6 +15,7 @@
 * Created Model Java Class.
 * Created Adapter Java Class.
 * Worked on Intent Tests.
+* created Unit Tests.
 * Continuous integration using Github Actions.
 * Created App Demonstration Video.
 * Created Continuous Integration with Github Actions Video.
@@ -25,7 +26,6 @@
 * Created addData Java Class.
 * Created Manager Java Class.
 * Intent Tests.
-* Unit Tests.
 * Contributed to App Demonstration Video.
 * Created Intent Testing Video.
 * Created Unit Testing Video.
